@@ -204,7 +204,7 @@ a:hover {
   position: relative;
   background: var(--navy);
   color: #ffffff;
-  padding: 76px 0 84px;
+  padding: 84px 0 92px;
   overflow: hidden;
 }
 
@@ -214,14 +214,15 @@ a:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.22;
+  object-position: center;
+  opacity: 0.72;
   z-index: 0;
 }
 
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(120deg, rgba(11, 34, 57, 0.94) 0%, rgba(19, 52, 87, 0.84) 55%, rgba(11, 34, 57, 0.88) 100%);
+  background: linear-gradient(105deg, rgba(7, 22, 39, 0.90) 0%, rgba(11, 34, 57, 0.68) 52%, rgba(11, 34, 57, 0.42) 100%);
   z-index: 1;
 }
 
@@ -236,14 +237,15 @@ a:hover {
 
 .hero-badge {
   display: inline-block;
-  background: rgba(56, 189, 248, 0.16);
-  border: 1px solid rgba(56, 189, 248, 0.4);
+  background: rgba(11, 34, 57, 0.72);
+  border: 1px solid rgba(56, 189, 248, 0.55);
   color: #bae6fd;
   font-size: 0.85rem;
   font-weight: 700;
   padding: 6px 14px;
   border-radius: 999px;
   margin-bottom: 18px;
+  backdrop-filter: blur(6px);
 }
 
 .hero h1 {
@@ -252,13 +254,15 @@ a:hover {
   line-height: 1.18;
   font-weight: 800;
   letter-spacing: -0.02em;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
 }
 
 .hero-lead {
   font-size: 1.06rem;
-  color: #dbeafe;
+  color: #e2f1ff;
   margin: 0 0 28px;
   max-width: 600px;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
 }
 
 .hero-actions {
@@ -273,15 +277,17 @@ a:hover {
   flex-wrap: wrap;
   gap: 18px;
   font-size: 0.9rem;
-  color: #cbd5e1;
+  color: #e2e8f0;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
 }
 
 .hero-card {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  backdrop-filter: blur(10px);
+  background: rgba(8, 25, 44, 0.76);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  backdrop-filter: blur(12px);
   border-radius: 16px;
   padding: 28px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
 }
 
 .hero-card h2 {
