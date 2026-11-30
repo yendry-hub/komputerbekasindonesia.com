@@ -12,7 +12,7 @@
     // GRATIS: Isi dengan URL Web App Google Apps Script Anda untuk mencatat klik WA
     // ke Google Sheets + menampilkan Built-in Visitor Counter global di footer.
     // Contoh: 'https://script.google.com/macros/s/AKfycb.../exec'
-    trackerEndpoint: ''
+    trackerEndpoint: 'https://script.google.com/macros/s/AKfycbwRpTD7CtcyxjXY72J2xg4huI3_654XPYrBumgbr0D0LYCL9en74V_p8kMzcqwhkyY/exec'
   };
 
   /* 1. Sticky Header Shadow & Mobile Menu Toggle */
